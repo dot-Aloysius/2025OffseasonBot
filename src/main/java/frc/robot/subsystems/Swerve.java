@@ -323,6 +323,7 @@ public class Swerve extends TunerSwerveDrivetrain implements Subsystem {
 		}
 
 		LimelightHelpers.SetFiducialIDFiltersOverride(VisionConstants.LimelightName, ids);
+    }
 
 
     public Pose2d getPose() {
